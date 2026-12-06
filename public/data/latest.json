@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-05T22:40:36.761Z",
+  "generatedAt": "2026-12-06T22:44:50.628Z",
   "area": "New Brunswick (province-wide regulated maximum)",
   "regulated": {
     "regularSelfServe": 155.9,
     "regularFullServe": 159.3,
     "midGrade": 168.9,
     "premium": 182,
-    "diesel": 228.8,
-    "furnace": 225.5,
+    "diesel": 215.2,
+    "furnace": 212,
     "propane": 115.8,
     "source": "NBEUB",
     "sourceUrl": "https://nbeub.ca/current-petroleum-prices-2",
-    "effectiveDate": "2026-12-04",
+    "effectiveDate": "2026-12-06",
     "effectiveDateVerified": true
   },
   "prediction": null,
